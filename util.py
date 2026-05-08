@@ -198,6 +198,8 @@ def load_pickle(pickle_file):
         raise
     return pickle_data
 
+
+
 def load_adj(pkl_filename):
     sensor_ids, sensor_id_to_ind, adj = load_pickle(pkl_filename)
     return adj
